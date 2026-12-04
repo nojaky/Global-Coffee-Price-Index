@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-26T15:51:38+00:00",
-  "latestObservation": "2026-10-01",
+  "updatedAt": "2026-12-04T06:26:16+00:00",
+  "latestObservation": "2026-11-01",
   "exchangeRate": 1342.41,
   "exchangeRateDate": "2026-11-20",
   "unit": "U.S. cents per pound",
@@ -13,11 +13,6 @@
     "exchange_rate": "DEXKOUS"
   },
   "rows": [
-    {
-      "date": "2016-10-01",
-      "arabica": 179.16899,
-      "robusta": 103.87265
-    },
     {
       "date": "2016-11-01",
       "arabica": 184.1585,
@@ -617,6 +612,11 @@
       "date": "2026-10-01",
       "arabica": 335.65835,
       "robusta": 164.65403
+    },
+    {
+      "date": "2026-11-01",
+      "arabica": 319.78262,
+      "robusta": 150.59267
     }
   ]
 }
